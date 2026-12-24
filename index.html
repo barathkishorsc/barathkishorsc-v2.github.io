@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en" class="is-booting">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BARATH KISHOR S C — PCB Design · Embedded Systems · Web Development</title>
+<meta name="description" content="Portfolio of Barath Kishor S C — ECE undergraduate specializing in PCB Design, Embedded Systems, IoT, and Web Development.">
+<meta name="theme-color" content="#000000">
+
+<link rel="preload" href="public/fonts/bodonimoda-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="public/fonts/oswald-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="public/fonts/oswald-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="src/styles/app.css">
+<link rel="stylesheet" href="src/styles/universe.css">
+<link rel="stylesheet" href="src/styles/chrono.css">
+<link rel="stylesheet" href="src/styles/projects.css">
+<link rel="stylesheet" href="src/styles/finale.css">
+</head>
+<body id="top">
+
+<!-- Grand opening architectural curtain (parts swiftly as video plays live) -->
+<div class="opening" id="opening" aria-hidden="true">
+  <div class="opening__panel opening__panel--top"></div>
+  <div class="opening__panel opening__panel--bot"></div>
+  <div class="opening__center">
+    <p class="opening__label">Portfolio · 2026</p>
+    <p class="opening__name">Barath Kishor S C</p>
+    <span class="opening__line"></span>
+    <p class="opening__sub">PCB Design · Embedded IoT · Web Development</p>
+  </div>
+</div>
+
+<!-- Clean, executive fixed header (always accessible on every page) -->
+<header class="hdr" id="hdr">
+  <a class="hdr__mark" href="#top" data-nav aria-label="Barath Kishor S C, home">
+    <span class="mark-word">Barath Kishor S C</span>
+  </a>
+
+  <span class="hdr__div" aria-hidden="true"></span>
+
+  <p class="hdr__roles">
+    <span>PCB Design</span><span>Embedded IoT</span><span>Web Dev</span>
+  </p>
+
+  <nav class="hdr__nav" aria-label="Primary">
+    <ul>
+      <li><a href="#top" class="is-active" data-nav>Home</a></li>
+      <li><a href="#universe" data-nav>Skills</a></li>
+      <li><a href="#chrono" data-nav>Journey</a></li>
+      <li><a href="#gallery" data-nav>Projects</a></li>
+      <li><a href="#fin" data-nav>Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="hdr__meta">
+    <span class="hdr__metaLabel">Erode, TN · 2026</span>
+    <span class="hdr__pips" aria-hidden="true"><i></i></span>
+  </div>
+
+  <button class="hdr__burger" id="burger" aria-expanded="false" aria-controls="menu">
+    <span aria-hidden="true"></span><span aria-hidden="true"></span>
+    <span class="sr-only">Menu</span>
+  </button>
+</header>
+
+<!-- Mobile menu (fixed above all sections) -->
+<nav class="menu" id="menu" aria-label="Primary, expanded" hidden>
+  <ul>
+    <li><a href="#top" class="is-active" data-nav>Home</a></li>
+    <li><a href="#universe" data-nav>Skills</a></li>
+    <li><a href="#chrono" data-nav>Journey</a></li>
+    <li><a href="#gallery" data-nav>Projects</a></li>
+    <li><a href="#fin" data-nav>Contact</a></li>
+  </ul>
+  <p class="menu__tag">Barath Kishor S C · Erode, Tamil Nadu</p>
+</nav>
+
+<div class="stage-wrap" id="heroStage">
+  <!-- Full-bleed intro video (unchanged clip), plays after a 1s delay -->
+  <video class="hero-video" id="heroVideo" muted playsinline loop preload="auto" aria-hidden="true">
+    <source src="public/media/hero_intro.mp4" type="video/mp4">
+  </video>
+  <div class="hero-scrim" aria-hidden="true"></div>
+
+  <!-- Minimal lower-band hero identity (keeps face completely unobstructed) -->
+  <div class="hero-copy">
+    <p class="hero-copy__eyebrow">B.E. Electronics &amp; Communication Engineering</p>
+    <h1 class="hero-copy__name">Barath Kishor S C</h1>
+    <p class="hero-copy__roles">PCB Design <span>·</span> Embedded IoT <span>·</span> Web Development</p>
+    <div class="hero-copy__actions">
+      <a class="hero-btn hero-btn--primary" href="#gallery" data-nav>View Projects</a>
+      <a class="hero-btn hero-btn--ghost" href="#fin" data-nav>Contact Me</a>
+    </div>
+  </div>
+
+  <a class="hero-scroll" href="#universe" data-nav aria-label="Scroll to Skills">
+    <span>Scroll</span>
+    <i aria-hidden="true"></i>
+  </a>
+
+  <noscript>
+    <div class="fallback">
+      <p>Barath Kishor S C</p>
+      <small>ECE Undergraduate · PCB Design · Embedded Systems · Web Development</small>
+    </div>
+  </noscript>
+</div>
+
+<main class="flow">
+  <div class="hero-spacer" aria-hidden="true"></div>
+
+  <!-- ==================================================================== -->
+  <!-- Scene 2: Simple, Corporate-Ready PCB Design Interest & Proof         -->
+  <section class="universe" id="universe" aria-labelledby="uniTitle">
+    <canvas id="uniStage" aria-hidden="true"></canvas>
+
+    <div class="pcb-wrap">
+      <header class="pcb-intro">
+        <p class="pcb-over">Scene 02 · Area of Interest</p>
+        <h2 class="pcb-title" id="uniTitle">Passion for PCB Design</h2>
+        <p class="pcb-lead">
+          I enjoy turning electronic circuit ideas into clean, reliable physical boards — from
+          drawing the first schematic to routing copper traces and testing working ESP32 hardware.
+        </p>
+      </header>
+
+      <!-- Simple 4-step process line: readable in 3 seconds -->
+      <ol class="pcb-steps" aria-label="My PCB design workflow">
+        <li class="pcb-step">
+          <span class="pcb-step__num">01</span>
+          <h3>Schematic</h3>
+          <p>Plan clear circuits, power rails, and sensor connections.</p>
+        </li>
+        <li class="pcb-step">
+          <span class="pcb-step__num">02</span>
+          <h3>Layout</h3>
+          <p>Place components neatly and route clean 45° copper traces.</p>
+        </li>
+        <li class="pcb-step">
+          <span class="pcb-step__num">03</span>
+          <h3>Verify</h3>
+          <p>Run electrical and design rule checks for reliability.</p>
+        </li>
+        <li class="pcb-step">
+          <span class="pcb-step__num">04</span>
+          <h3>Build</h3>
+          <p>Export fabrication files, assemble, and test live hardware.</p>
+        </li>
+      </ol>
+
+      <!-- Clean 2-column proof strip for recruiters & hiring managers -->
+      <div class="pcb-proof">
+        <div class="pcb-panel">
+          <p class="pcb-panel__lbl">Certifications &amp; Workshops</p>
+          <ul class="pcb-creds">
+            <li>
+              <strong>Electronic PCB &amp; Hardware Product Development</strong>
+              <span>Unistring Tech Solutions · 2026</span>
+            </li>
+            <li>
+              <strong>PCB Design &amp; Fabrication</strong>
+              <span>Kongu Engineering College · 2025</span>
+            </li>
+            <li>
+              <strong>Altium Workshop on PCB Design</strong>
+              <span>Kongu Engineering College · 2025</span>
+            </li>
+            <li>
+              <strong>Automotive Protocols Workshop</strong>
+              <span>Forge, KCT Tech Park · 2026</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pcb-panel">
+          <p class="pcb-panel__lbl">What I Focus On</p>
+          <div class="pcb-focus">
+            <span>Altium Designer</span>
+            <span>Schematic Capture</span>
+            <span>PCB Layout &amp; Routing</span>
+            <span>DRC Verification</span>
+            <span>Gerber &amp; BOM Output</span>
+            <span>ESP32 &amp; Sensor Boards</span>
+            <span>Hardware Testing</span>
+            <span>Web Dashboards (HTML/CSS/JS)</span>
+          </div>
+          <p class="pcb-note">
+            Putting PCB &amp; embedded skills to work in my
+            <a href="#gallery" data-nav>Integrated Wearable Device &amp; Smart Energy Meter →</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================================== -->
+  <!-- Scene 3: Journey Through Time (real resume timeline)                 -->
+  <section class="chrono" id="chrono" aria-labelledby="chronoTitle">
+    <div class="chrono__pin">
+      <canvas id="chronoStage" aria-hidden="true"></canvas>
+
+      <h2 class="chrono__title" id="chronoTitle">
+        <span>A</span><span>Journey</span><span>Through</span><span>Time</span>
+      </h2>
+      <p class="chrono__rail" aria-hidden="true">
+        <i></i>
+        <span>Circuits</span><span>PCBs</span><span>Sensors</span>
+        <span>Web</span><span>Me</span>
+        <i></i>
+      </p>
+
+      <p class="chrono__hint" aria-hidden="true">
+        Move<br>to travel<br>through time<i></i>
+      </p>
+      <p class="chrono__note chrono__note--bl" aria-hidden="true">
+        Erode,<br>Tamil Nadu<br>B.E. ECE<br>2024 – 2028
+      </p>
+      <p class="chrono__note chrono__note--br" aria-hidden="true">
+        Still<br>building<br>what's<br>next<i></i>
+      </p>
+
+      <div class="chrono__deck" id="chronoDeck"></div>
+      <canvas id="chronoFront" aria-hidden="true"></canvas>
+    </div>
+  </section>
+
+  <!-- ==================================================================== -->
+  <!-- Scene 4: Projects & Credentials Amphitheatre                         -->
+  <section class="gallery" id="gallery" aria-labelledby="galleryTitle">
+    <div class="gallery__pin">
+      <canvas id="galleryStage" aria-hidden="true"></canvas>
+
+      <div class="gallery__world">
+        <div class="gallery__deck" id="galleryDeck"></div>
+        <img class="gallery__person" id="galleryPerson"
+             src="public/projects/person.png" alt="" draggable="false">
+      </div>
+
+      <h2 class="g-label g-label--projects" id="galleryTitle">Projects</h2>
+      <p class="g-label g-label--ideas" aria-hidden="true">
+        Hardware<br>Embedded<br>Interfaces<br><b>Real Impact</b>
+      </p>
+      <p class="g-label g-label--scroll" aria-hidden="true">
+        Click Any<br>Card To<br>Explore
+      </p>
+      <p class="g-label g-label--real" aria-hidden="true">
+        Real<br>Builds<br>Real<br>Hardware
+      </p>
+      <p class="g-label g-label--tomorrow" aria-hidden="true">
+        Engineering<br>A Smarter<br>Tomorrow
+      </p>
+      <span class="g-label g-label--num" id="galleryNum" aria-hidden="true">01</span>
+    </div>
+  </section>
+
+</main>
+
+<!-- Interactive Project / Credential Detail Modal -->
+<div class="pmodal" id="projModal" role="dialog" aria-modal="true" aria-labelledby="projModalTitle" hidden>
+  <div class="pmodal__card">
+    <button type="button" class="pmodal__close" id="projModalClose" aria-label="Close details">&times;</button>
+    <div class="pmodal__imgWrap" id="projModalImgWrap">
+      <img id="projModalImg" src="" alt="">
+    </div>
+    <div class="pmodal__body">
+      <p class="pmodal__badge" id="projModalBadge"></p>
+      <h3 class="pmodal__title" id="projModalTitle"></h3>
+      <p class="pmodal__sub" id="projModalSub"></p>
+      <p class="pmodal__desc" id="projModalBody"></p>
+      <div class="pmodal__tags" id="projModalTags"></div>
+      <div class="pmodal__actions">
+        <a class="pmodal__link" id="projModalLink" href="#" target="_blank" rel="noopener noreferrer" hidden></a>
+        <a class="pmodal__link pmodal__link--ghost" id="projModalRepo" href="#" target="_blank" rel="noopener noreferrer" hidden></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ====================================================================== -->
+<!-- Finale: Clean architectural closing page + sliding resume dossier      -->
+<footer class="fin" id="fin" aria-label="Closing">
+  <div class="fin__pin">
+    <div class="fin__stage1" id="finStage1">
+      <canvas id="finBack" aria-hidden="true"></canvas>
+
+      <div class="fin-hero">
+        <p class="fin-hero__status">
+          <i class="fin-hero__dot" aria-hidden="true"></i>
+          Open To Opportunities · Erode, Tamil Nadu
+        </p>
+        <p class="fin-hero__eyebrow">Let&rsquo;s Build Something Meaningful</p>
+        <h2 class="fin-hero__name">Barath Kishor S C</h2>
+        <p class="fin-hero__role">
+          Electronics &amp; Communication Engineering Undergraduate · PCB Design · Embedded IoT · Web Development
+        </p>
+
+        <div class="fin-hero__actions">
+          <a class="fin-btn fin-btn--primary" href="mailto:barathkishorsc@gmail.com">Email Me</a>
+          <a class="fin-btn" href="https://github.com/barathkishorsc" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a class="fin-btn" href="https://www.linkedin.com/in/barath-kishor-s-c-97b908326/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+
+        <div class="fin-hero__rule" aria-hidden="true"></div>
+
+        <div class="fin-hero__meta">
+          <div class="fin-hero__metaItem">
+            <small>Education</small>
+            <span>B.E. ECE · Kongu Engineering College<br>2024 – 2028</span>
+          </div>
+          <div class="fin-hero__metaItem">
+            <small>Core Focus</small>
+            <span>PCB Design &amp; Layout · ESP32 &amp; IoT<br>Responsive Web Apps</span>
+          </div>
+          <div class="fin-hero__metaItem">
+            <small>Direct Contact</small>
+            <span>barathkishorsc@gmail.com<br>+91 8248830003</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fin__bar">
+      <a href="mailto:barathkishorsc@gmail.com">barathkishorsc@gmail.com</a>
+      <nav class="fin__soc" aria-label="Social">
+        <a href="https://github.com/barathkishorsc" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/barath-kishor-s-c-97b908326/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://barathkishorsc.netlify.app" target="_blank" rel="noopener noreferrer">Portfolio</a>
+      </nav>
+      <small class="fin__c">&copy; 2026 Barath Kishor S C &mdash; Erode, Tamil Nadu</small>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
